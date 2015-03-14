@@ -5,7 +5,7 @@ This is how the /orders and /orders/:id routes are mapped to their respective re
 ```ruby
 App = Webmachine::Application.new do |app|
   app.routes do
-    add ["orders"], OrdersResource
+    add ["orders"], OrderResource
     add ["orders", :id], OrderResource
   end
 end
